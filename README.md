@@ -8,7 +8,7 @@ Research notes on rendering a node's routing as a circuit: an A/V matrix modelle
 |---|---|
 | **Recipe** | none — data, not a container: other stacks read it or copy it in |
 | **Source** | `SRC/` (this repository — https://github.com/LikeDotAudio/APK.plugin.vendors.KICAD.git) — `SRC/Research/Node rendering - ki cad/` — no crate |
-| **Used by** | reference data; nothing builds it. `POD.THIN/OS/system/pipeline.json` still lists it under its old path `APK:PODS/POD:APK/APK:data:KICAD/…` |
+| **Used by** | reference data; nothing builds it. `POD.THIN/OS/system/pipeline.json` places it at `PODS/POD.THICK/DATA/DATA.KICAD/SRC/Research/…` |
 
 Was `Vendors/kiCad/` in the retired VENDORS repository.
 
