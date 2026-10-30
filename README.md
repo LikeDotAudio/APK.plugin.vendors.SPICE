@@ -1,14 +1,32 @@
-# APK:data:KICAD
+# DATA.KICAD
 
-KiCad research — node rendering from the schematic tools.
+Research notes on rendering a node's routing as a circuit: an A/V matrix modelled as a SPICE netlist, simulated with ngspice and drawn as DXF. Despite the name, there are no KiCad files here — the work is SPICE and HTML.
 
 | | |
 |---|---|
 | **Recipe** | none — data, not a container: other stacks read it or copy it in |
-| **Source** | `SRC/` (this repository — https://github.com/LikeDotAudio/APK.plugin.vendors.KICAD.git) — `SRC/Research` — no crate |
-| **Used by** | reference data; nothing builds it |
+| **Source** | `SRC/` (this repository — https://github.com/LikeDotAudio/APK.plugin.vendors.KICAD.git) — `SRC/Research/Node rendering - ki cad/` — no crate |
+| **Used by** | reference data; nothing builds it. `POD.THIN/OS/system/pipeline.json` still lists it under its old path `APK:PODS/POD:APK/APK:data:KICAD/…` |
 
 Was `Vendors/kiCad/` in the retired VENDORS repository.
+
+## What is in the folder
+
+| File | What it is |
+|---|---|
+| `generate_matrix.js` | Node script that writes a SPICE netlist for a 30×30 video matrix plus patch points and an audio matrix (crosspoints as `SW` switches) |
+| `full_matrix_sim.cir`, `Audio and Video Matrix.cir` | Netlists of that matrix (the first is the generator's output) |
+| `server.ts` | WebSocket server on `ws://localhost:8080`: on `update_routes` it writes `Dynamic_Matrix.cir`, runs `ngspice -b` and streams the result back. Needs `ws` and `ngspice`; a sketch, never wired into a stack |
+| `index.htm` | "A/V Matrix Controller" — the page that talks to `server.ts` |
+| `Spice to dxf*.htm` | Four standalone generations of a SPICE → DXF converter/previewer |
+| `Install Spice/first.cir` | First ngspice test: an RC low-pass with 100 Hz and 10 kHz sources |
+
+## Philosophy
+
+- **Research is kept, not shipped.** The folder is a record of an experiment, versioned so it is not lost, and deliberately not in any image (no `Docker/`, no workspace membership).
+- **Routing is a circuit.** The experiment's premise: a crosspoint is a switch with an on-resistance, so a routing table can be simulated and drawn rather than only listed (`generate_matrix.js`, `.model MatrixSW SW(...)`).
+
+Plans for this repo live in the house roadmap, `Documentation/🛣Roadmap/roadmap.htm` in APK.audio.
 
 ---
 
