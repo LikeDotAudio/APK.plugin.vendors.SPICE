@@ -1,5 +1,7 @@
 # DATA.KICAD
 
+**Wiki:** [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
+
 Research notes on rendering a node's routing as a circuit: an A/V matrix modelled as a SPICE netlist, simulated with ngspice and drawn as DXF. Despite the name, there are no KiCad files here — the work is SPICE and HTML.
 
 | | |
