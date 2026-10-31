@@ -8,7 +8,7 @@ Is `DATA.KICAD` deployed? Written by `.apk.scripts/smoke.py` from the module's o
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
-| pushed | [APK.plugin.vendors.KICAD](https://github.com/LikeDotAudio/APK.plugin.vendors.KICAD.git) | ✅ | HEAD is on origin |
+| pushed | [APK.plugin.vendors.SPICE](https://github.com/LikeDotAudio/APK.plugin.vendors.SPICE.git) | ✅ | HEAD is on origin |
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THICK/DATA/DATA.KICAD`
 

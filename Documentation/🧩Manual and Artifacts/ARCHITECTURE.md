@@ -2,7 +2,7 @@
 
 ← [Wiki home](../README.md)
 
-Everything is in `SRC/Research/Node rendering - ki cad/`. The experiment: model an A/V routing matrix as a SPICE netlist, simulate it with ngspice, draw it as DXF.
+Everything is in `SRC/Research/SPICE-routing-research/`. The experiment: model an A/V routing matrix as a SPICE netlist, simulate it with ngspice, draw it as DXF.
 
 | File | Role |
 |---|---|

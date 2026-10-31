@@ -7,6 +7,7 @@ Not built, not tested, not baked into any image, not served. It is delivered onl
 **Not automated:** everything. No live URL.
 
 ## Delivered from the 2026-10-30 audit
+- **Renamed to match content** — remote `APK.plugin.vendors.KICAD` → `APK.plugin.vendors.SPICE` (redirect kept) and the research folder `Node rendering - ki cad` → `SPICE-routing-research`, 2026-10-31 with the owner's go-ahead. Root `pipeline.json` and `.gitmodules` updates handed to the root owner.
 
 - **No test walks into this repo** — EDITOR.simulator.SPICE (S06) now tests against its own frozen fixture `fixtures/full_matrix_sim.cir.gz`; its remaining mentions of `…/DATA.KICAD/SRC/Research/…` are provenance comments (`signal_path.py`, `examples/av_matrix.py`, `test_io_roundtrip.py:41`). Documented in README. Verified by grep of EDITOR.simulator.SPICE for `DATA.KICAD` (comments only).
 - **Frozen and superseded, one generation kept** — README says the folder is frozen and superseded by EDITOR.simulator.SPICE; `Spice to dxf.htm`, `…1`, `…2` deleted (history keeps them), `Spice to dxf3.htm` (the A/V Matrix & Patch Visualizer) kept.
