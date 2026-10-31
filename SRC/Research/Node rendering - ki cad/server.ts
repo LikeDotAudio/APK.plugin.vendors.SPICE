@@ -1,5 +1,9 @@
 // Part of the APK.audio project — http://APK.audio — made by Anthony Kuzub
 // MIT Licence. Free, for everyone, for ever. Full text in LICENSE at the root.
+// FROZEN RESEARCH SKETCH (DATA.KICAD README): never run on a node. It binds
+// :8080, Storage-Portal's port, trusts every JSON message it is sent and writes
+// Dynamic_Matrix.cir into the cwd. The maintained SPICE work is
+// POD.THIN/Softapps/EDITORS/EDITOR.simulator.SPICE.
 import { WebSocketServer, WebSocket } from 'ws';
 import { spawn } from 'child_process';
 import * as fs from 'fs';
