@@ -1,0 +1,27 @@
+name: r_axial
+
+entries:
+    - code: "R_Axial"
+      example: "R_Axial"
+    - code: Length
+      prefix: L
+      example: 3.6mm
+      title: Resistor body length
+    - code: Diameter
+      prefix: D
+      example: 1.6mm
+      title: Body diameter
+    - code: Pitch
+      prefix: P
+      example: 2.54mm
+      title: Lead spacing
+    - code: Modifiers
+      optional: 1
+      title: Modifiers to footprint specifications
+    - code: Orientation
+      example: Vertical
+      title: Resistor orientation (Vertical / Horizontal)
+      optional: 1
+    - code: Options
+      title: Extra footprint options
+      optional: 1

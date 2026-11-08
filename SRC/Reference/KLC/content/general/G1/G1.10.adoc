@@ -1,0 +1,13 @@
++++
+title = "G1.10 Embedding files"
+weight = 210
++++
+
+Symbols and Footprints **must not** contain embedded files. Thus the _embedded fonts_ checkbox also should never be set.
+
+The feature is intended to embed datasheets, 3D models or fonts. All of those most likely are not compatible with the library license.
+Also, this would vastly increase the file size of the repositories.
+
+Possible exceptions from this rule:
+
+. SPICE models in symbols

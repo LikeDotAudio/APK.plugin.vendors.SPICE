@@ -1,0 +1,27 @@
+name: fuse
+
+entries:
+    - code: Fuse
+      example: Fuse
+    - code: MAN
+      example: Littelfuse
+      title: Manufacturer name
+      optional: 1
+    - code: Series
+      title: Manufacturer series name
+      optional: 1
+    - code: MPN
+      example: LVR100
+      title: Manufacturer part number
+      optional: 1
+    - code: Body size
+      title: Major fuse dimensions
+    - code: Modifiers
+      title: Footprint modifiers if non standard
+      optional: 1
+    - code: Orientation
+      title: Orientation of fuse, if multiple orientations are available
+      optional: 1
+    - code: Options
+      title: Extra footprint options
+      optional: 1

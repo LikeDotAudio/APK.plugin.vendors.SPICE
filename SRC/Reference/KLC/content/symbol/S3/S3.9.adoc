@@ -1,0 +1,5 @@
++++
+title = "S3.9 De-Morgan representation"
++++
+
+A symbol should not have an alternate body style. The `De Morgan representation` feature should not be used. 

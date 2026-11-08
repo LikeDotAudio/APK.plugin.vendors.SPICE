@@ -1,0 +1,130 @@
+[
+ {
+  "refdes": "A",
+  "type": "removable Sub-assembly or plug-in module"
+ },
+ {
+  "refdes": "AE",
+  "type": "Antenna"
+ },
+ {
+  "refdes": "BT",
+  "type": "Battery"
+ },
+ {
+  "refdes": "C",
+  "type": "Capacitor"
+ },
+ {
+  "refdes": "D",
+  "type": "Diode"
+ },
+ {
+  "refdes": "DS",
+  "type": "Display"
+ },
+ {
+  "refdes": "F",
+  "type": "Fuse"
+ },
+ {
+  "refdes": "FB",
+  "type": "Ferrite bead"
+ },
+ {
+  "refdes": "FD",
+  "type": "Fiducial"
+ },
+ {
+  "refdes": "FL",
+  "type": "Filter"
+ },
+ {
+  "refdes": "H",
+  "type": "Hardware (mounting screws, etc)"
+ },
+ {
+  "refdes": "J",
+  "type": "Jack, fixed part of a connector pair"
+ },
+ {
+  "refdes": "JP",
+  "type": "Jumper / link"
+ },
+ {
+  "refdes": "K",
+  "type": "Relay"
+ },
+ {
+  "refdes": "L",
+  "type": "Inductor, coil, ferrite bead"
+ },
+ {
+  "refdes": "LS",
+  "type": "Loudspeaker or buzzer"
+ },
+ {
+  "refdes": "M",
+  "type": "Motor"
+ },
+ {
+  "refdes": "MK",
+  "type": "Microphone"
+ },
+ {
+  "refdes": "P",
+  "type": "Plug, movable part of a connector pair"
+ },
+ {
+  "refdes": "Q",
+  "type": "Transistor"
+ },
+ {
+  "refdes": "R",
+  "type": "Resistor"
+ },
+ {
+  "refdes": "RN",
+  "type": "Resistor network"
+ },
+ {
+  "refdes": "RT",
+  "type": "Thermistor"
+ },
+ {
+  "refdes": "RV",
+  "type": "Varistor"
+ },
+ {
+  "refdes": "SW",
+  "type": "Switch"
+ },
+ {
+  "refdes": "T",
+  "type": "Transformer"
+ },
+ {
+  "refdes": "TC",
+  "type": "Thermocouple"
+ },
+ {
+  "refdes": "TJ",
+  "type": "Thermal Jumper"
+ },
+ {
+  "refdes": "TP",
+  "type": "Test point"
+ },
+ {
+  "refdes": "U",
+  "type": "Integrated circuit (IC)"
+ },
+ {
+  "refdes": "Y",
+  "type": "Crystal / oscillator"
+ },
+ {
+  "refdes": "Z",
+  "type": "Zener diode"
+ }
+]

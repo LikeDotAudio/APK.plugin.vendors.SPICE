@@ -1,0 +1,22 @@
+name: fuse_smd
+
+entries:
+    - code: Fuse
+      example: Fuse
+    - code: Imperial size
+      example: "0805"
+      title: Imperial case size
+      optional: 1
+    - code: Metric size
+      title: Metric case size
+      suffix: Metric
+      optional: 1
+    - code: Modifiers
+      title: Footprint  modifiers if non standard
+      optional: 1
+    - code: Orientation
+      title: Orientation with respect to board plane
+      optional: 1
+    - code: Options
+      title: Footprint options
+      optional: 1

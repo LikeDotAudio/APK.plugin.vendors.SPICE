@@ -1,0 +1,6 @@
++++
+title = "G1.2 Withdrawn"
+weight = 202
++++
+
+This rule was withdrawn.

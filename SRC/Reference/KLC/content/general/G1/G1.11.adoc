@@ -1,0 +1,16 @@
++++
+title = "G1.11 Default font"
+weight = 211
++++
+
+All text should use the default KiCad stroke font.
+
+{{< klcimg src="G1.11a" title="Only KiCad stroke font is allowed." >}}
+
+Exceptions:
+
+. Text in 3D models may use "real" fonts as appropriate. Open source
+  fonts should be used to allow others to edit the models.
+. Text in graphical symbols may use graphical polygons as text when they require
+  a specific font as part of a logo, but may not embed their own fonts
+  (see G1.10).

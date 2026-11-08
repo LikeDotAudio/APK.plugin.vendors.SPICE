@@ -2,7 +2,26 @@
 
 **Wiki:** [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
 
-Research notes on rendering a node's routing as a circuit: an A/V matrix modelled as a SPICE netlist, simulated with ngspice and drawn as DXF. Despite the name, there are no KiCad files here — the work is SPICE and HTML.
+Two things: **the KiCad reference** we develop against (`SRC/Reference/`, live) and research notes on rendering a node's routing as a circuit (`SRC/Research/`, frozen).
+
+## SRC/Reference/KLC — the KiCad Library Conventions
+
+KiCad is a target: what we write must open in KiCad 10 and could be merged into the stock library
+([kicad-symbols](https://gitlab.com/kicad/libraries/kicad-symbols)). The rules are the KiCad Library Conventions
+([klc.kicad.org](https://klc.kicad.org)); `SRC/Reference/KLC/` is their source text (`content/`: every G / S / F / M rule as
+AsciiDoc; `data/fpnaming/`: the footprint naming tables; `refdes.html`: the S6.1 reference designators), copied from
+gitlab.com/kicad/libraries/klc on 2026-11-07, dual GPL-3 / CC-BY 3.0 (`LICENSE*` beside it). Look a rule up there when
+developing; cite it in code as `KLC S4.2`.
+
+`python3 -I SRC/Reference/KLC/build_index.py --js <DATATYPE.KiCad>/js/klcRules.js` writes `klc-rules.json` (rule id →
+title, section, file), `refdes.json`, and the ES module the KiCad softapps import. Re-run it after refreshing the copy.
+
+Who uses it: **DATATYPE.KiCad** `js/kicadLibrary.js` — reads any KiCad 6–10 `.kicad_sym` (a whole kicad-symbols checkout
+parses: 22 916 symbols, 0 failures, every file written back unchanged), makes a KLC symbol from a BIM part or its IFC type,
+writes KiCad 10 files with our `APK_*` fields or the bare kicad-symbols layout (`<Library>.kicad_symdir/<Name>.kicad_sym`),
+and checks a symbol against KLC rule by rule.
+
+## SRC/Research — frozen
 
 **Frozen, superseded by [EDITOR.simulator.SPICE](../../../POD.THIN/Softapps/EDITORS/EDITOR.simulator.SPICE)** (`netlist_to_dxf.py`, `signal_path.py`). Nothing here is maintained or run; it is kept as the record of the experiment. The editor's tests carry their own frozen copy of the 30×30 netlist (`fixtures/full_matrix_sim.cir.gz`) and no longer read this folder; its remaining mentions of this path are provenance comments.
 
@@ -10,7 +29,7 @@ Research notes on rendering a node's routing as a circuit: an A/V matrix modelle
 |---|---|
 | **Recipe** | none — data, not a container: other stacks read it or copy it in |
 | **Source** | `SRC/` (this repository — https://github.com/LikeDotAudio/APK.plugin.vendors.SPICE.git) — `SRC/Research/SPICE-routing-research/` — no crate |
-| **Used by** | reference data; nothing builds it. `POD.THIN/OS/system/pipeline.json` places it at `PODS/POD.THICK/DATA/DATA.KICAD/SRC/Research/…` |
+| **Used by** | `SRC/Reference/KLC` → DATATYPE.KiCad (`js/klcRules.js`); `SRC/Research` is reference data nothing builds. `POD.THIN/OS/system/pipeline.json` places it at `PODS/POD.THICK/DATA/DATA.KICAD/SRC/Research/…` |
 
 Was `Vendors/kiCad/` in the retired VENDORS repository.
 

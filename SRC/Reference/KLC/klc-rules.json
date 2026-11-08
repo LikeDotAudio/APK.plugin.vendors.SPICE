@@ -1,0 +1,527 @@
+{
+ "F1": {
+  "title": "Footprint Libraries",
+  "section": "Footprint",
+  "file": "content/footprint/F1/_index.adoc"
+ },
+ "F1.1": {
+  "title": "Footprint libraries are categorized by function",
+  "section": "Footprint",
+  "file": "content/footprint/F1/F1.1.adoc"
+ },
+ "F1.2": {
+  "title": "Connector footprint libraries",
+  "section": "Footprint",
+  "file": "content/footprint/F1/F1.2.adoc"
+ },
+ "F2": {
+  "title": "General Footprint Naming Guidelines",
+  "section": "Footprint",
+  "file": "content/footprint/F2/_index.adoc"
+ },
+ "F2.1": {
+  "title": "General footprint naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F2/F2.1.adoc"
+ },
+ "F2.2": {
+  "title": "Footprint naming field prefixes",
+  "section": "Footprint",
+  "file": "content/footprint/F2/F2.2.adoc"
+ },
+ "F2.3": {
+  "title": "Manufacturer specific version of generic footprints",
+  "section": "Footprint",
+  "file": "content/footprint/F2/F2.3.adoc"
+ },
+ "F2.4": {
+  "title": "Footprint naming for non-standard pin numbering",
+  "section": "Footprint",
+  "file": "content/footprint/F2/F2.4.adoc"
+ },
+ "F2.5": {
+  "title": "Footprint naming conventions for specific components",
+  "section": "Footprint",
+  "file": "content/footprint/F2/F2.5.adoc"
+ },
+ "F3": {
+  "title": "Specific Naming Conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/_index.adoc"
+ },
+ "F3.1": {
+  "title": "SMD chip package naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.1.adoc"
+ },
+ "F3.2": {
+  "title": "Resistor naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.2.adoc"
+ },
+ "F3.3": {
+  "title": "Capacitor naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.3.adoc"
+ },
+ "F3.4": {
+  "title": "SMD IC package naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.4.adoc"
+ },
+ "F3.5": {
+  "title": "THT IC package naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.5.adoc"
+ },
+ "F3.6": {
+  "title": "Connector naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.6.adoc"
+ },
+ "F3.7": {
+  "title": "Fuse naming conventions",
+  "section": "Footprint",
+  "file": "content/footprint/F3/F3.7.adoc"
+ },
+ "F4": {
+  "title": "General Footprint Requirements",
+  "section": "Footprint",
+  "file": "content/footprint/F4/_index.adoc"
+ },
+ "F4.1": {
+  "title": "Datasheet recommendations take priority",
+  "section": "Footprint",
+  "file": "content/footprint/F4/F4.1.adoc"
+ },
+ "F4.2": {
+  "title": "Pin 1 should be located at the top left",
+  "section": "Footprint",
+  "file": "content/footprint/F4/F4.2.adoc"
+ },
+ "F4.3": {
+  "title": "Connected copper elements have the same pad number",
+  "section": "Footprint",
+  "file": "content/footprint/F4/F4.3.adoc"
+ },
+ "F4.4": {
+  "title": "Thermal pads",
+  "section": "Footprint",
+  "file": "content/footprint/F4/F4.4.adoc"
+ },
+ "F4.5": {
+  "title": "Specifying footprint keepout areas",
+  "section": "Footprint",
+  "file": "content/footprint/F4/F4.5.adoc"
+ },
+ "F4.6": {
+  "title": "Local clearance and settings should be set to zero",
+  "section": "Footprint",
+  "file": "content/footprint/F4/F4.6.adoc"
+ },
+ "F5": {
+  "title": "Layer Requirements",
+  "section": "Footprint",
+  "file": "content/footprint/F5/_index.adoc"
+ },
+ "F5.1": {
+  "title": "Silkscreen layer requirements",
+  "section": "Footprint",
+  "file": "content/footprint/F5/F5.1.adoc"
+ },
+ "F5.2": {
+  "title": "Fabrication layer requirements",
+  "section": "Footprint",
+  "file": "content/footprint/F5/F5.2.adoc"
+ },
+ "F5.3": {
+  "title": "Courtyard layer requirements",
+  "section": "Footprint",
+  "file": "content/footprint/F5/F5.3.adoc"
+ },
+ "F5.4": {
+  "title": "Elements on the graphic layer should not overlap",
+  "section": "Footprint",
+  "file": "content/footprint/F5/F5.4.adoc"
+ },
+ "F6": {
+  "title": "Surface Mount Components",
+  "section": "Footprint",
+  "file": "content/footprint/F6/_index.adoc"
+ },
+ "F6.1": {
+  "title": "Footprint component type must be set to surface mount",
+  "section": "Footprint",
+  "file": "content/footprint/F6/F6.1.adoc"
+ },
+ "F6.2": {
+  "title": "Footprint anchor should be placed in the middle of the component body",
+  "section": "Footprint",
+  "file": "content/footprint/F6/F6.2.adoc"
+ },
+ "F6.3": {
+  "title": "Pad requirements for SMD footprints",
+  "section": "Footprint",
+  "file": "content/footprint/F6/F6.3.adoc"
+ },
+ "F7": {
+  "title": "Through Hole Components",
+  "section": "Footprint",
+  "file": "content/footprint/F7/_index.adoc"
+ },
+ "F7.1": {
+  "title": "Footprint placement type must be set to Through Hole",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.1.adoc"
+ },
+ "F7.2": {
+  "title": "Footprint anchor should placed at the location of Pin-1",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.2.adoc"
+ },
+ "F7.3": {
+  "title": "Pin 1 should be rectangular or a rounded rectangle. Other pads circular or oval",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.3.adoc"
+ },
+ "F7.4": {
+  "title": "Pad requirements for THT footprints",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.4.adoc"
+ },
+ "F7.5": {
+  "title": "Minimum annular ring width",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.5.adoc"
+ },
+ "F7.6": {
+  "title": "THT hole diameter",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.6.adoc"
+ },
+ "F7.7": {
+  "title": "Oval holes (plated milled slots)",
+  "section": "Footprint",
+  "file": "content/footprint/F7/F7.7.adoc"
+ },
+ "F8": {
+  "title": "Component types",
+  "section": "Footprint",
+  "file": "content/footprint/F8/_index.adoc"
+ },
+ "F8.1": {
+  "title": "Non SMD/THT components",
+  "section": "Footprint",
+  "file": "content/footprint/F8/F8.1.adoc"
+ },
+ "F9": {
+  "title": "Footprint Properties",
+  "section": "Footprint",
+  "file": "content/footprint/F9/_index.adoc"
+ },
+ "F9.1": {
+  "title": "Footprint meta-data is filled in as appropriate",
+  "section": "Footprint",
+  "file": "content/footprint/F9/F9.1.adoc"
+ },
+ "F9.2": {
+  "title": "Footprint properties are as default values unless otherwise required in datasheet",
+  "section": "Footprint",
+  "file": "content/footprint/F9/F9.2.adoc"
+ },
+ "F9.3": {
+  "title": "Footprint 3D model requirements",
+  "section": "Footprint",
+  "file": "content/footprint/F9/F9.3.adoc"
+ },
+ "G1": {
+  "title": "General Guidelines",
+  "section": "General",
+  "file": "content/general/G1/_index.adoc"
+ },
+ "G1.1": {
+  "title": "Only standard characters are used for naming libraries and components",
+  "section": "General",
+  "file": "content/general/G1/G1.1.adoc"
+ },
+ "G1.2": {
+  "title": "Withdrawn",
+  "section": "General",
+  "file": "content/general/G1/G1.2.adoc"
+ },
+ "G1.3": {
+  "title": "Libraries are organized by functionality",
+  "section": "General",
+  "file": "content/general/G1/G1.3.adoc"
+ },
+ "G1.4": {
+  "title": "English language should be used throughout libraries",
+  "section": "General",
+  "file": "content/general/G1/G1.4.adoc"
+ },
+ "G1.5": {
+  "title": "Plural naming is to be avoided",
+  "section": "General",
+  "file": "content/general/G1/G1.5.adoc"
+ },
+ "G1.6": {
+  "title": "Capitalization conventions",
+  "section": "General",
+  "file": "content/general/G1/G1.6.adoc"
+ },
+ "G1.7": {
+  "title": "Library files use Unix style line endings",
+  "section": "General",
+  "file": "content/general/G1/G1.7.adoc"
+ },
+ "G1.8": {
+  "title": "Contributions to the official library must be made using the current stable version",
+  "section": "General",
+  "file": "content/general/G1/G1.8.adoc"
+ },
+ "G1.9": {
+  "title": "Dimensional units",
+  "section": "General",
+  "file": "content/general/G1/G1.9.adoc"
+ },
+ "G1.10": {
+  "title": "Embedding files",
+  "section": "General",
+  "file": "content/general/G1/G1.10.adoc"
+ },
+ "G1.11": {
+  "title": "Default font",
+  "section": "General",
+  "file": "content/general/G1/G1.11.adoc"
+ },
+ "G2": {
+  "title": "Generic and Fully Specified Symbols",
+  "section": "General",
+  "file": "content/general/G2/_index.adoc"
+ },
+ "G2.1": {
+  "title": "Definition of terms: Generic and fully specified symbols",
+  "section": "General",
+  "file": "content/general/G2/G2.1.adoc"
+ },
+ "G3": {
+  "title": "Special Pin Numbering",
+  "section": "General",
+  "file": "content/general/G3/_index.adoc"
+ },
+ "G3.1": {
+  "title": "Relays",
+  "section": "General",
+  "file": "content/general/G3/G3.1.adoc"
+ },
+ "G3.2": {
+  "title": "Audio Connectors",
+  "section": "General",
+  "file": "content/general/G3/G3.2.adoc"
+ },
+ "M1": {
+  "title": "Contributing Models",
+  "section": "3D model",
+  "file": "content/model/M1/_index.adoc"
+ },
+ "M1.1": {
+  "title": "The contributor must own the rights to share the 3D model",
+  "section": "3D model",
+  "file": "content/model/M1/M1.1.adoc"
+ },
+ "M1.2": {
+  "title": "Withdrawn",
+  "section": "3D model",
+  "file": "content/model/M1/M1.2.adoc"
+ },
+ "M1.3": {
+  "title": "Source files for 3D models must be supplied",
+  "section": "3D model",
+  "file": "content/model/M1/M1.3.adoc"
+ },
+ "M2": {
+  "title": "3D File Requirements",
+  "section": "3D model",
+  "file": "content/model/M2/_index.adoc"
+ },
+ "M2.1": {
+  "title": "3D models must be supplied in STEP format",
+  "section": "3D model",
+  "file": "content/model/M2/M2.1.adoc"
+ },
+ "M2.2": {
+  "title": "Model alignment and scaling",
+  "section": "3D model",
+  "file": "content/model/M2/M2.2.adoc"
+ },
+ "M2.3": {
+  "title": "Freecad is the preferred design tool",
+  "section": "3D model",
+  "file": "content/model/M2/M2.3.adoc"
+ },
+ "S1": {
+  "title": "Symbol Libraries",
+  "section": "Symbol",
+  "file": "content/symbol/S1/_index.adoc"
+ },
+ "S1.1": {
+  "title": "Symbol libraries should be categorized by function",
+  "section": "Symbol",
+  "file": "content/symbol/S1/S1.1.adoc"
+ },
+ "S2": {
+  "title": "Symbol Naming",
+  "section": "Symbol",
+  "file": "content/symbol/S2/_index.adoc"
+ },
+ "S2.1": {
+  "title": "General symbol naming guidelines",
+  "section": "Symbol",
+  "file": "content/symbol/S2/S2.1.adoc"
+ },
+ "S2.2": {
+  "title": "Non-functional variations in part number should be replaced with wildcard",
+  "section": "Symbol",
+  "file": "content/symbol/S2/S2.2.adoc"
+ },
+ "S2.3": {
+  "title": "Where parts are available in multiple footprint options, a separate symbol must be drawn for each footprint",
+  "section": "Symbol",
+  "file": "content/symbol/S2/S2.3.adoc"
+ },
+ "S3": {
+  "title": "General Symbol Requirements",
+  "section": "Symbol",
+  "file": "content/symbol/S3/_index.adoc"
+ },
+ "S3.1": {
+  "title": "Origin is centered on the middle of the symbol",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.1.adoc"
+ },
+ "S3.2": {
+  "title": "Text fields should use a common text size of 50mils",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.2.adoc"
+ },
+ "S3.3": {
+  "title": "Symbol outline and fill requirements",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.3.adoc"
+ },
+ "S3.4": {
+  "title": "Symbols with complex functionality may incorporate simple functional diagrams",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.4.adoc"
+ },
+ "S3.5": {
+  "title": "Pin connection points must be placed outside of the symbol",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.5.adoc"
+ },
+ "S3.6": {
+  "title": "Pin name position offset",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.6.adoc"
+ },
+ "S3.7": {
+  "title": "Pin numbering for specialized pads",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.7.adoc"
+ },
+ "S3.8": {
+  "title": "Multi unit symbols",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.8.adoc"
+ },
+ "S3.9": {
+  "title": "De-Morgan representation",
+  "section": "Symbol",
+  "file": "content/symbol/S3/S3.9.adoc"
+ },
+ "S4": {
+  "title": "Pin Requirements",
+  "section": "Symbol",
+  "file": "content/symbol/S4/_index.adoc"
+ },
+ "S4.1": {
+  "title": "General pin requirements",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.1.adoc"
+ },
+ "S4.2": {
+  "title": "Pins should be grouped by function",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.2.adoc"
+ },
+ "S4.3": {
+  "title": "Rules for pin stacking",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.3.adoc"
+ },
+ "S4.4": {
+  "title": "Pin electrical type",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.4.adoc"
+ },
+ "S4.5": {
+  "title": "Pins not connected on the footprint may be omitted from the symbol",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.5.adoc"
+ },
+ "S4.6": {
+  "title": "Hidden pins",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.6.adoc"
+ },
+ "S4.7": {
+  "title": "Active low pins should be designated using a bar above the symbol name",
+  "section": "Symbol",
+  "file": "content/symbol/S4/S4.7.adoc"
+ },
+ "S5": {
+  "title": "Footprint Association",
+  "section": "Symbol",
+  "file": "content/symbol/S5/_index.adoc"
+ },
+ "S5.1": {
+  "title": "Symbols with a default footprint link to a valid footprint file",
+  "section": "Symbol",
+  "file": "content/symbol/S5/S5.1.adoc"
+ },
+ "S5.2": {
+  "title": "Footprint filters must match all appropriate footprints. They should be designed to result in no false suggestions.",
+  "section": "Symbol",
+  "file": "content/symbol/S5/S5.2.adoc"
+ },
+ "S6": {
+  "title": "Symbol Metadata",
+  "section": "Symbol",
+  "file": "content/symbol/S6/_index.adoc"
+ },
+ "S6.1": {
+  "title": "Component Reference Designator (RefDes)",
+  "section": "Symbol",
+  "file": "content/symbol/S6/S6.1.adoc"
+ },
+ "S6.2": {
+  "title": "Symbol fields and metadata filled out as required",
+  "section": "Symbol",
+  "file": "content/symbol/S6/S6.2.adoc"
+ },
+ "S7": {
+  "title": "Special Symbols",
+  "section": "Symbol",
+  "file": "content/symbol/S7/_index.adoc"
+ },
+ "S7.1": {
+  "title": "Power symbols",
+  "section": "Symbol",
+  "file": "content/symbol/S7/S7.1.adoc"
+ },
+ "S7.2": {
+  "title": "Graphical symbols",
+  "section": "Symbol",
+  "file": "content/symbol/S7/S7.2.adoc"
+ }
+}

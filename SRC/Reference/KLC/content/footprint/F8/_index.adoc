@@ -1,0 +1,3 @@
+---
+title: F8 Component types
+---

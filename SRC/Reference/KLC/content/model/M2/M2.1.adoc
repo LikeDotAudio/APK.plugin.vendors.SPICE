@@ -1,0 +1,5 @@
++++
+title = "M2.1 3D models must be supplied in STEP format"
++++
+
+Any 3D model contribution to the KiCad library must be made in STEP format.
