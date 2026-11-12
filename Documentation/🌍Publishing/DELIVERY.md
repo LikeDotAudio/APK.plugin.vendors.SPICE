@@ -15,5 +15,11 @@ Not built, not tested, not baked into any image, not served. It is delivered onl
 - **Prototype server marked never-run** — `server.ts` header and README: do not run on a node (8080 is Storage-Portal's, no validation).
 - **Kept by design: `full_matrix_sim.cir` beside its generator** — the record of the experiment; the consumer's tests have their own copy. PRINCIPLES.md.
 
+## Delivered 2026-11-11 – 2026-11-12
+
+From this repository's own commits (the commit message is the record):
+
+- wiki: lanes, README and smoke result refreshed (wiki.py + smoke.py) (`461f8b5`)
+
 ## Releases
 - **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
