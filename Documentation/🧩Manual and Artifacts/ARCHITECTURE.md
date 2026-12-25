@@ -2,15 +2,28 @@
 
 ← [Wiki home](../README.md)
 
-Everything is in `SRC/Research/SPICE-routing-research/`. The experiment: model an A/V routing matrix as a SPICE netlist, simulate it with ngspice, draw it as DXF.
+Two parts with no code in common.
+
+## SRC/Reference/KLC (live)
+
+```
+content/{general,symbol,footprint,model}/  rules as AsciiDoc
+data/fpnaming/                             footprint naming tables
+refdes.html                                S6.1 reference designators
+build_index.py  ->  klc-rules.json, refdes.json, [--js] klcRules.js
+```
+
+The softapp `DATATYPE.KiCad` imports the generated module. Nothing else in the repository runs.
+
+## SRC/Research/SPICE-routing-research (frozen)
 
 | File | Role |
 |---|---|
-| `generate_matrix.js` | `node generate_matrix.js` writes a netlist for a 30×30 video matrix with patch points plus an audio matrix; crosspoints are `SW` switches |
+| `generate_matrix.js` | writes a netlist: two 30×30 video stages with patch points and a 100×100 audio stage, crosspoints as `SW` switches |
 | `full_matrix_sim.cir`, `Audio and Video Matrix.cir` | netlists of that matrix |
-| `server.ts` | WebSocket server on `ws://localhost:8080`: on `update_routes` it writes `Dynamic_Matrix.cir`, runs `ngspice -b`, streams the result back (needs `ws` and `ngspice`) |
+| `server.ts` | WebSocket server: on `update_routes` writes `Dynamic_Matrix.cir`, runs `ngspice -b`, sends the result back |
 | `index.htm` | "A/V Matrix Controller", the client of `server.ts` |
-| `Spice to dxf.htm` … `Spice to dxf3.htm` | four standalone generations of a SPICE → DXF converter/previewer |
+| `Spice to dxf3.htm` | the last of four drafts of a netlist previewer |
 | `Install Spice/first.cir` | first ngspice test: an RC low-pass with 100 Hz and 10 kHz sources |
 
-Data flow when run by hand: `index.htm` → `update_routes` → `server.ts` → `Dynamic_Matrix.cir` → `ngspice -b` → result → page.
+Superseded by `EDITOR.simulator.SPICE` (`netlist_to_dxf.py`, `signal_path.py`).
