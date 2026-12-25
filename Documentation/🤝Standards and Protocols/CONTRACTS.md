@@ -37,3 +37,17 @@ Consumers: `POD.THIN/Softapps/DATATYPE/DATATYPE.KiCad/js/klcRules.js` (and `EDIT
 ## Standards
 
 KiCad Library Conventions (klc.kicad.org), dual GPL-3 / CC-BY 3.0 (`LICENSE*` beside the copy). SPICE netlist syntax as ngspice reads it.
+
+## More contracts of the research sketch
+
+| Item | Value | Kept at |
+|---|---|---|
+| `server.ts` output parsing | ngspice `-b` standard output: a header line that starts `Index` and contains `time`, then a `---` line, then rows until a blank line | `server.ts:63-89` |
+| `index.htm` grid | 8 x 8 crosspoints (`inputs`, `outputs`); chart series keys `time`, `v(vid_in_1)`, `v(vid_final_2)` | `index.htm:83-84`, `:177-179` |
+| `Spice to dxf3.htm` input | A netlist text area. It reads `V_...` lines with 6 or more fields (node, voltage) and `X_...` lines; a control above 2.5 V means active. "Download DXF" writes only a log line and a status text; it makes no file. | `Spice to dxf3.htm:268-299`, `:371-373` |
+
+## Audit coverage
+
+Read for this audit (comment-only and blank lines skipped): `README.md`, `SRC/Reference/KLC/{README.adoc,build_index.py,refdes.html,LICENSE}`, `SRC/Research/SPICE-routing-research/{generate_matrix.js,server.ts,index.htm,Spice to dxf3.htm,Audio and Video Matrix.cir,Install Spice/first.cir}`, and as samples the start of `klc-rules.json`, `refdes.json` and `full_matrix_sim.cir`.
+
+Not read: the KLC rule text (`SRC/Reference/KLC/content/**/*.adoc`, `data/fpnaming/*.yaml`; copied third-party text), `LICENSE.CCBY`, `LICENSE.GPL3`, the rest of the generated netlist and JSON.
